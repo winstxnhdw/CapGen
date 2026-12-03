@@ -7,6 +7,6 @@ on:
 
 jobs:
   deploy:
-    uses: winstxnhdw/actions/.github/workflows/spaces-deploy.yml@c63efef933e87e5bc96a0441f6178ecf97790371 # main
+    uses: winstxnhdw/actions/.github/workflows/spaces-deploy.yml@6528fbbbd3a5f4f1fe229b1d2288ce7589c63bb9 # main
     secrets:
       token: ${{ secrets.HF_TOKEN }}
