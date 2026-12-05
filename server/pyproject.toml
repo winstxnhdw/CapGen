@@ -3,9 +3,9 @@ name = "server"
 version = "2.0.0"
 requires-python = ">=3.14.3, <3.15"
 dependencies = [
-    "granian>=2.8.9",
+    "granian>=2.8.10",
     "litestar>=2.25.0",
-    "pydantic-settings>=2.16.3",
+    "pydantic-settings>=2.16.4",
     "uvloop>=0.23.0; sys_platform != 'win32'",
     "picologging>=0.9.3; python_version < '3.13'",
     "prometheus-client>=0.26.0",
@@ -14,7 +14,7 @@ dependencies = [
     "captions",
     "fast-query-parsers>=1.0.3",
     "opentelemetry-instrumentation-asgi>=0.58b0",
-    "opentelemetry-exporter-otlp-proto-http>=1.45.3",
+    "opentelemetry-exporter-otlp-proto-http>=1.46.1",
     "opentelemetry-instrumentation-system-metrics>=0.59b0",
 ]
 
